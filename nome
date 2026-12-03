@@ -1,0 +1,20 @@
+<?php
+
+$nomeCompleto = readline("");
+
+$nomeSemEspacos = str_replace(" ", "", $nomeCompleto);
+$qtdCaracteres = mb_strlen($nomeSemEspacos, "UTF-8");
+echo "1. Quantidade de caracteres (sem espaços): " . $qtdCaracteres . "\n";
+
+
+echo "2. Maiúsculas: " . strtoupper($nomeCompleto) . "\n";
+
+
+echo "3. Minúsculas: " . strtolower($nomeCompleto) . "\n";
+
+
+$partesNome = explode(" ", trim($nomeCompleto));
+echo "4. Primeiro nome: " . $partesNome[0] . "\n";
+
+$nomeSubstituido = str_ireplace("a", "@", $nomeCompleto);
+echo "5. Substituição: " . $nomeSubstituido . "\n";
