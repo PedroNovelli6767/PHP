@@ -1,6 +1,5 @@
 <?php
 
-// Substitua pelo link direto do arquivo .txt ou caminho local
 $url = "https://raw.githubusercontent.com/jeffersonchaves/txtbooks/refs/heads/master/alice_pt_br.txt?utm_source=chatgpt.com"; 
 $texto = file_get_contents($url);
 
